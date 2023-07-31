@@ -9,7 +9,7 @@ Enter the following command in your terminal to find `go/bin` directory:
 echo `go env GOPATH`/bin
 ```
 
-# Bash installation
+# Bash Installation
 ```
 echo "export PATH=$(echo `go env GOPATH`/bin):$PATH" >> ~/.bashrc
 ```
