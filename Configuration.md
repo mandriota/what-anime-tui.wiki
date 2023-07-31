@@ -1,6 +1,6 @@
 Config is read from `$HOME/.config/wat/wat.toml`
 
-# Default config:
+# Default config
 ```toml
 [appearance]
 # Specifies background color by hex or ANSI value.
